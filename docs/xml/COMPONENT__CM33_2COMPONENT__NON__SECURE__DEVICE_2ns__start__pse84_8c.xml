@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.2" xml:lang="en-US">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.6" xml:lang="en-US">
   <compounddef id="COMPONENT__CM33_2COMPONENT__NON__SECURE__DEVICE_2ns__start__pse84_8c" kind="file" language="C++">
     <compoundname>COMPONENT_CM33/COMPONENT_NON_SECURE_DEVICE/ns_start_pse84.c</compoundname>
     <includes local="no">stdio.h</includes>

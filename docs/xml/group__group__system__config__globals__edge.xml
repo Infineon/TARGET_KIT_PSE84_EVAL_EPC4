@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.2" xml:lang="en-US">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.6" xml:lang="en-US">
   <compounddef id="group__group__system__config__globals__edge" kind="group">
     <compoundname>group_system_config_globals_edge</compoundname>
     <title>Global Variables</title>
@@ -13,7 +13,7 @@
 <para>Holds the system core clock, which is the system clock frequency supplied to the SysTick timer and the processor core clock. </para>
         </briefdescription>
         <detaileddescription>
-<para>This variable implements the CMSIS Core global variable. Refer to the <ulink url="http://www.keil.com/pack/doc/CMSIS/Core/html/group__system__init__gr.html">CMSIS documentation</ulink> for more details. This variable can be used by debuggers to query the frequency of the debug timer or to configure the trace clock speed.</para>
+<para>This variable implements the CMSIS Core global variable. Refer to the [CMSIS documentation] (<ulink url="http://www.keil.com/pack/doc/CMSIS/Core/html/group__system__init__gr.html">http://www.keil.com/pack/doc/CMSIS/Core/html/group__system__init__gr.html</ulink> &quot;System and Clock Configuration&quot;) for more details. This variable can be used by debuggers to query the frequency of the debug timer or to configure the trace clock speed.</para>
 <para><simplesect kind="attention"><para>Compilers must be configured to avoid removing this variable in case the application program is not using it. Debugging systems require the variable to be physically present in memory so that it can be examined to configure the debugger.</para>
 </simplesect>
 Holds the system core clock, which is the system clock frequency supplied to the SysTick timer and the processor core clock. </para>

@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.2" xml:lang="en-US">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.6" xml:lang="en-US">
   <compounddef id="system__pse84_8h" kind="file" language="C++">
     <compoundname>system_pse84.h</compoundname>
     <includes local="no">stdint.h</includes>
@@ -53,7 +53,7 @@
 <para>Holds the system core clock, which is the system clock frequency supplied to the SysTick timer and the processor core clock. </para>
         </briefdescription>
         <detaileddescription>
-<para>This variable implements the CMSIS Core global variable. Refer to the <ulink url="http://www.keil.com/pack/doc/CMSIS/Core/html/group__system__init__gr.html">CMSIS documentation</ulink> for more details. This variable can be used by debuggers to query the frequency of the debug timer or to configure the trace clock speed.</para>
+<para>This variable implements the CMSIS Core global variable. Refer to the [CMSIS documentation] (<ulink url="http://www.keil.com/pack/doc/CMSIS/Core/html/group__system__init__gr.html">http://www.keil.com/pack/doc/CMSIS/Core/html/group__system__init__gr.html</ulink> &quot;System and Clock Configuration&quot;) for more details. This variable can be used by debuggers to query the frequency of the debug timer or to configure the trace clock speed.</para>
 <para><simplesect kind="attention"><para>Compilers must be configured to avoid removing this variable in case the application program is not using it. Debugging systems require the variable to be physically present in memory so that it can be examined to configure the debugger.</para>
 </simplesect>
 Holds the system core clock, which is the system clock frequency supplied to the SysTick timer and the processor core clock. </para>
@@ -203,7 +203,8 @@ Populates system clock frequency variables with the provided values.</para>
     <detaileddescription>
 <para><simplesect kind="version"><para>1.0</para>
 </simplesect>
-<simplesect kind="copyright"><para>Copyright 2016-2025 Cypress Semiconductor Corporation SPDX-License-Identifier: Apache-2.0</para>
+</para>
+<para><simplesect kind="copyright"><para>Copyright 2016-2025 Cypress Semiconductor Corporation SPDX-License-Identifier: Apache-2.0</para>
 </simplesect>
 Licensed under the Apache License, Version 2.0 (the &quot;License&quot;); you may not use this file except in compliance with the License. You may obtain a copy of the License at <verbatim>http://www.apache.org/licenses/LICENSE-2.0
 </verbatim> Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an &quot;AS IS&quot; BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License. </para>

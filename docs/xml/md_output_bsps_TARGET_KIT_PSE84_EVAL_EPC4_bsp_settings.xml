@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.2" xml:lang="en-US">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.6" xml:lang="en-US">
   <compounddef id="md_output_bsps_TARGET_KIT_PSE84_EVAL_EPC4_bsp_settings" kind="page">
     <compoundname>md_output_bsps_TARGET_KIT_PSE84_EVAL_EPC4_bsp_settings</compoundname>
     <title>Peripheral Default BSP Settings</title>

@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygenindex xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="index.xsd" version="1.9.2" xml:lang="en-US">
+<doxygenindex xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="index.xsd" version="1.9.6" xml:lang="en-US">
   <compound refid="mt__bsp__user__guide_8md" kind="file"><name>mt_bsp_user_guide.md</name>
   </compound>
   <compound refid="cybsp__bt__config_8c" kind="file"><name>cybsp_bt_config.c</name>
@@ -6072,7 +6072,9 @@
     <member refid="group__group__system__config__cm33__functions__edge_1ga8f3b905620b91664007b3ba7fe58c133" kind="function"><name>Cy_SysCM33Enable</name></member>
     <member refid="group__group__system__config__cm33__functions__edge_1gaa45b4961fc31a1b0bf59ff42aa59c1cd" kind="function"><name>Cy_SysCM33Reset</name></member>
     <member refid="group__group__system__config__cm33__functions__edge_1gaa9fe7771438fdc28c0a4daaf8c0efd24" kind="function"><name>cy_CbusRemapAddr</name></member>
+    <member refid="group__group__system__config__cm33__functions__edge_1ga771d0e18c9c597a29ffa87f248f6c36e" kind="function"><name>cy_crypto_CbusRemapAddr</name></member>
     <member refid="group__group__system__config__cm33__functions__edge_1ga6004d48d31cfd458ce78d807803c2f5a" kind="function"><name>cy_AhbRemapAddr</name></member>
+    <member refid="group__group__system__config__cm33__functions__edge_1ga946e8e06c64d837be3e10df79341080d" kind="function"><name>cy_crypto_AhbRemapAddr</name></member>
   </compound>
   <compound refid="system__pse84_8h" kind="file"><name>system_pse84.h</name>
     <member refid="group__group__system__config__system__macro__edge_1ga2c3161220ca73cd6884dcaba546bf772" kind="define"><name>CY_STARTUP_M33_ID</name></member>
@@ -6127,7 +6129,9 @@
     <member refid="group__group__system__config__cm33__functions__edge_1ga8f3b905620b91664007b3ba7fe58c133" kind="function"><name>Cy_SysCM33Enable</name></member>
     <member refid="group__group__system__config__cm33__functions__edge_1gaa45b4961fc31a1b0bf59ff42aa59c1cd" kind="function"><name>Cy_SysCM33Reset</name></member>
     <member refid="group__group__system__config__cm33__functions__edge_1gaa9fe7771438fdc28c0a4daaf8c0efd24" kind="function"><name>cy_CbusRemapAddr</name></member>
+    <member refid="group__group__system__config__cm33__functions__edge_1ga771d0e18c9c597a29ffa87f248f6c36e" kind="function"><name>cy_crypto_CbusRemapAddr</name></member>
     <member refid="group__group__system__config__cm33__functions__edge_1ga6004d48d31cfd458ce78d807803c2f5a" kind="function"><name>cy_AhbRemapAddr</name></member>
+    <member refid="group__group__system__config__cm33__functions__edge_1ga946e8e06c64d837be3e10df79341080d" kind="function"><name>cy_crypto_AhbRemapAddr</name></member>
   </compound>
   <compound refid="group__group__system__config__cm55__functions__edge" kind="group"><name>group_system_config_cm55_functions_edge</name>
     <member refid="group__group__system__config__cm55__functions__edge_1gae852a7b7f1309b8d97c11eb2ee713179" kind="function"><name>Cy_SysCM55GetStatus</name></member>

@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8' standalone='no'?>
-<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.2" xml:lang="en-US">
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.9.6" xml:lang="en-US">
   <compounddef id="group__group__system__config__cm33__functions__edge" kind="group">
     <compoundname>group_system_config_cm33_functions_edge</compoundname>
     <title>Cortex-M33 Control Functions</title>
@@ -133,6 +133,43 @@
         </inbodydescription>
         <location file="output/bsps/TARGET_KIT_PSE84_EVAL_EPC4/system_edge.h" line="192" column="24" bodyfile="output/bsps/TARGET_KIT_PSE84_EVAL_EPC4/system_edge.h" bodystart="192" bodyend="228"/>
       </memberdef>
+      <memberdef kind="function" id="group__group__system__config__cm33__functions__edge_1ga771d0e18c9c597a29ffa87f248f6c36e" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>static uint32_t cy_crypto_CbusRemapAddr</definition>
+        <argsstring>(const void *addr)</argsstring>
+        <name>cy_crypto_CbusRemapAddr</name>
+        <param>
+          <type>const void *</type>
+          <declname>addr</declname>
+        </param>
+        <briefdescription>
+<para>CBUS crypto address remap remap address for masters on CBUS. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">addr</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>pointer to be remap</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="retval"><parameteritem>
+<parameternamelist>
+<parametername>remap</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>address </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="output/bsps/TARGET_KIT_PSE84_EVAL_EPC4/system_edge.h" line="240" column="24" bodyfile="output/bsps/TARGET_KIT_PSE84_EVAL_EPC4/system_edge.h" bodystart="240" bodyend="276"/>
+      </memberdef>
       <memberdef kind="function" id="group__group__system__config__cm33__functions__edge_1ga6004d48d31cfd458ce78d807803c2f5a" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>uint32_t</type>
         <definition>static uint32_t cy_AhbRemapAddr</definition>
@@ -168,7 +205,44 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="output/bsps/TARGET_KIT_PSE84_EVAL_EPC4/system_edge.h" line="240" column="24" bodyfile="output/bsps/TARGET_KIT_PSE84_EVAL_EPC4/system_edge.h" bodystart="240" bodyend="277"/>
+        <location file="output/bsps/TARGET_KIT_PSE84_EVAL_EPC4/system_edge.h" line="289" column="24" bodyfile="output/bsps/TARGET_KIT_PSE84_EVAL_EPC4/system_edge.h" bodystart="289" bodyend="326"/>
+      </memberdef>
+      <memberdef kind="function" id="group__group__system__config__cm33__functions__edge_1ga946e8e06c64d837be3e10df79341080d" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>uint32_t</type>
+        <definition>static uint32_t cy_crypto_AhbRemapAddr</definition>
+        <argsstring>(const void *addr)</argsstring>
+        <name>cy_crypto_AhbRemapAddr</name>
+        <param>
+          <type>const void *</type>
+          <declname>addr</declname>
+        </param>
+        <briefdescription>
+<para>AHB address remap for crypto remap address for masters. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername direction="in">addr</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>pointer to be remap</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="retval"><parameteritem>
+<parameternamelist>
+<parametername>remap</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>address </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="output/bsps/TARGET_KIT_PSE84_EVAL_EPC4/system_edge.h" line="338" column="24" bodyfile="output/bsps/TARGET_KIT_PSE84_EVAL_EPC4/system_edge.h" bodystart="338" bodyend="375"/>
       </memberdef>
       </sectiondef>
     <briefdescription>
