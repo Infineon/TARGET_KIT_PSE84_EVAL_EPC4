@@ -5,7 +5,7 @@
 The PSOC™ Edge E84 Evaluation Kit (KIT_PSE84_EVAL) is based on the PSOC™ Edge family of devices. It enables the evaluation and development of applications for the PSOC™ Edge E84 EPC4 MCU.
 
 
-
+![](docs/html/board.png)
 
 To use code from the BSP, simply include a reference to `cybsp.h`.
 
@@ -132,4 +132,4 @@ See the [BSP API Reference Manual][api] for the complete list of the provided in
 [settings]: https://infineon.github.io/TARGET_KIT_PSE84_EVAL_EPC4/html/md_bsp_settings.html
 
 ---
-© Cypress Semiconductor Corporation (an Infineon company) or an affiliate of Cypress Semiconductor Corporation, 2019-2025.
+© Infineon Technologies AG or an affiliate of Infineon Technologies AG, 2019-2026.
